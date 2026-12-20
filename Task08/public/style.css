@@ -1,0 +1,31 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f3f6fa; color: #162e42; font: 16px/1.5 "Segoe UI", sans-serif }
+header { background: #102a40; padding: 18px 5% }
+header a { color: white; font-size: 21px; font-weight: 700 }
+header span { color: #52dfca; margin-right: 8px; letter-spacing: 2px }
+main { width: min(1120px, 92%); margin: 44px auto }
+h1 { font-size: clamp(26px,4vw,36px); letter-spacing: -1px }
+small { font: 600 16px "Segoe UI"; background: #dae6ee; padding: 4px 10px; border-radius: 20px; vertical-align: middle }
+.panel, form { background: white; border: 1px solid #dfe6ee; border-radius: 14px; overflow: auto; margin-bottom: 22px }
+table { border-collapse: collapse; width: 100%; text-align: left }
+td, th { padding: 18px 14px; white-space: nowrap }
+th { background: #e6eef5; color: #40596e; font-size: 14px }
+td { border-top: 1px solid #edf1f5 }
+td:first-child { font-weight: 600 }
+tr:hover { background: #f7fbff }
+.actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; font-size: 14px }
+a { color: #1261a3; text-decoration: none; font-weight: 600 }
+a:hover { text-decoration: underline }
+.danger { color: #b42439 }
+.button, button { display: inline-block; font: 600 16px "Segoe UI"; background: #007568; color: white; border: 0; padding: 12px 20px; border-radius: 8px; cursor: pointer }
+.remove { background: #b42439 }
+button:hover, .button:hover { filter: brightness(.9); text-decoration: none }
+form { max-width: 500px; padding: 26px; overflow-wrap: anywhere }
+label { display: block; margin-bottom: 18px; font-weight: 600 }
+input { display: block; margin-top: 6px; width: 100%; border: 1px solid #aec1cf; border-radius: 6px; padding: 10px; font: 16px "Segoe UI" }
+@media(max-width: 760px) {
+    thead { display: none }
+    tr { display: block; padding: 14px; border-bottom: 1px solid #dae6ee }
+    td { display: block; white-space: normal; overflow-wrap: anywhere; padding: 3px; border: 0 }
+    .actions { margin-top: 10px; gap: 12px }
+}
