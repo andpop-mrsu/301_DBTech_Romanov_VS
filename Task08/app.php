@@ -19,7 +19,6 @@ function h($value) {
     return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-// В SQLite NOCASE не учитывает регистр кириллицы. Сравниваем позиции букв.
 function nameKey($name) {
     static $weights = [];
     if (!$weights) {
@@ -43,7 +42,6 @@ function getId($key) {
     return $id;
 }
 
-// Имена таблиц и столбцов берём только из этого списка.
 $sections = [
     'employees' => ['Мастера', 'мастера', [
         'last_name' => ['Фамилия', 'text'],
